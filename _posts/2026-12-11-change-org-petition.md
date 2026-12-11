@@ -6,7 +6,7 @@ permalink: /2026/12/11/change-org-petition
 author: Pavel Zhelnov
 ---
 
-> [Support my Change.org petition](http://change.org/ResearchWasteAware)
+> [Support my Change.org petition](https://change.org/ResearchWasteAware)
 
 I explain what I plan to release in the item 4 below, but it needs a bit of a buildup, so please bear with me. Your vote will gauge the direct public interest in the issue I'm unpacking  in the following four items. I'm not doing this for academic credit. It's more like, do people even care?
 
@@ -66,5 +66,5 @@ Do you want me to release all this stuff!?
 
 Sign the petition at:
 
-<http://change.org/ResearchWasteAware>
+<https://change.org/ResearchWasteAware>
 
