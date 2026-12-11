@@ -10,6 +10,8 @@ author: Pavel Zhelnov
 
 I explain what I plan to release in the item 4 below, but it needs a bit of a buildup, so please bear with me. Your vote will gauge the direct public interest in the issue I'm unpacking  in the following four items. I'm not doing this for academic credit. It's more like, do people even care?
 
+Note: I am not collecting donations. Please do not donate if the platform prompts you to. My research [has already been funded](/about). The goal of the petition is to gauge the public interest. Thanks.
+
 **Okay!** So:
 
 1\.
